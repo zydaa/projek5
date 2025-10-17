@@ -1,0 +1,189 @@
+
+:root {
+  --accent: #4f46e5;      
+  --muted: #555;          
+  --card-bg: #ffffff;     
+  --page-bg: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  --max-width: 1100px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(120deg, #f0f4ff 0%, #f9fcff 100%);
+  color:#222;
+  line-height:1.5;
+}
+
+.site-header {
+  text-align: center;
+  padding: 28px 16px;
+  background: linear-gradient(90deg, #6366f1, #3b82f6); 
+  color: #fff;
+  border-bottom: none;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.site-header h1{margin:0 0 6px; font-size:1.6rem}
+.subtitle{margin:0; color:var(--muted); font-size:0.95rem}
+
+.container{
+  max-width:var(--max-width);
+  margin:28px auto;
+  padding:0 16px 48px;
+}
+
+/* Catalog grid */
+.catalog{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  margin-bottom:28px;
+}
+.card{
+  background:var(--card-bg);
+  width:calc(50% - 9px);
+  border-radius:8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+.card h2{font-size:1.05rem; margin:0 0 6px}
+.card .short{color:var(--muted); margin:0 0 10px; font-size:0.95rem}
+
+.card-meta{
+  margin-top:auto;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.price{font-weight:700; color:#111}
+.btn{
+  text-decoration:none;
+  background:var(--accent);
+  color:#fff;
+  padding:8px 12px;
+  border-radius:6px;
+  font-size:0.95rem;
+}
+
+/* Details section */
+.details{margin-top:12px}
+.detail-card{
+  background:#fff;
+  padding:14px;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(20,30,50,0.04);
+  margin-bottom:12px;
+}
+.detail-card h3{margin:0 0 6px}
+.detail-card ul{margin:8px 0 12px 18px}
+.back-link{
+  display:inline-block;
+  text-decoration:none;
+  margin-top:6px;
+  color:var(--accent);
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 18px 10px;
+  color: #fff;
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  border-top: none;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+  
+  /* tambahan */
+  max-width: 1100px; 
+  margin: 36px auto 0 auto; 
+  border-radius: 12px; 
+}
+
+
+
+/* Responsive */
+@media (max-width:720px){
+  .card{width:100%}
+  .card img{height:190px}
+}
+
+/* Efek hover untuk tombol Detail */
+.btn {
+  text-decoration: none;
+  background:  #4f46e5;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+}
+
+/* Efek hover untuk kartu produk */
+.card {
+  background: var(--card-bg);
+  width: calc(50% - 9px);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.03);
+}
+
+/* Tombol 'Kembali ke katalog' */
+.btn-back {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  margin-top: 6px;
+}
+
+.btn-back:hover {
+  background: #1e63d5; 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(44, 123, 229, 0.3);
+}
+
